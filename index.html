@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+    <title>ELITE STORE</title>
+</head>
+<body>
+  <!-- الشريط العلوي  -->
+   <header class="navbar">
+   <div class="logo">Elite</div>
+   <!-- الموقع -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">shop</a>
+        <a href="#">Categories</a>
+        <a href="#">Contact</a>
+    </nav>
+    
+     <!-- أيقونات (سلة + حساب) -->
+  <div class="icons">
+    <div class="cart-icon-wrapper">
+      <span id="cart-icon">🛒</span>
+      <span id="cart-badge" class="cart-badge">0</span>
+    </div>
+    <span>👤</span>
+  </div>
+</header>
+<!-- اول جزء كبير في الصفحة -->
+ <section class="hero">
+    <div class="hero-text">
+<h1 data-text="لبستك عندنا">لبستك عندنا</h1>
+<!--  -->
+<p>ملابس المعصريبن الرقيين</p>
+<button>تسوق الان
+  
+</button>
+    </div>
+</section>
+<!-- categories -->
+ <section class="categories">
+
+    <div class="cat">shoes</div>
+    <div class="cat">T-Shirts</div>
+    <div class="cat">Hoodies</div>
+
+ </section>
+<!-- products -->
+ <section class="products">
+    <!-- كارت المنتج -->
+     <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="products1"
+        width="250">
+        <h3>حذاء رياضي احترافي مريج جدا للقدم</h3>
+        <p>60$</p>
+    <button>Add to Cart</button>
+        
+     </div>
+     <div class="card">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Product 2"
+    width="250">
+    <h3>Product 2</h3>
+    <p>$80</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7" alt="Product 3"
+    width="250">
+    <h3>Product 3</h3>
+    <p>$120</p>
+    <button>Add to Cart</button>
+  </div>
+ </section>
+ <!-- footer -->
+  <footer>
+    <!-- نافذة الترحيب -->
+    <div id="welcome-modal" class="welcome-overlay">
+      <div class="welcome-content">
+        <span id="close-welcome" class="close-welcome-btn">&times;</span>
+        <h1 class="logo">Elite</h1>
+        <h2>مرحباً بك في عالم الأناقة</h2>
+        <p>استمتع بتجربة تسوق فريدة مع أحدث صيحات الموضة</p>
+      </div>
+    </div>
+    <div id="cart-side-panel" class="cart-panel">
+  <div class="cart-header">
+    <h3>Shopping Cart</h3>
+    <span id="close-cart" style="cursor:pointer;">✖</span>
+  </div>
+  <div id="cart-items-container">
+    <p style="text-align:center; padding:20px; color:#666;">Your cart is empty</p>
+  </div>
+  <div class="cart-footer">
+    <div class="total">Total: $<span id="cart-total-price">0</span></div>
+    <button id="clear-cart-btn" class="clear-cart-btn">Clear Cart</button>
+    <button class="checkout-btn">Checkout Now</button>
+  </div>
+</div>
+    <p>&copy; 2026 Elite Store</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
